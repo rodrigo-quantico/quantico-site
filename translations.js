@@ -13,6 +13,10 @@ const translations = {
     "nav.about": "About us",
     "nav.appearance": "Appearance",
 
+    // Maintenance modal
+    "maintenance.title": "Sorry for the trouble, we are currently on a break.",
+    "maintenance.body": "If you need to contact us or need any clarifications, please send us an email to",
+
     // Scheduling page
     "scheduling.label": "Schedule a call",
     "scheduling.title": "Let's talk about your next project",
@@ -234,6 +238,10 @@ const translations = {
     "nav.portfolio": "Portafolio",
     "nav.about": "Sobre nosotros",
     "nav.appearance": "Apariencia",
+
+    // Maintenance modal
+    "maintenance.title": "Disculpa las molestias, en este momento estamos tomando un descanso.",
+    "maintenance.body": "Si necesitas contactarnos o tienes alguna duda, por favor envíanos un correo a",
 
     // Scheduling page
     "scheduling.label": "Agenda una llamada",
