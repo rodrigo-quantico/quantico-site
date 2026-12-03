@@ -32,7 +32,7 @@
   <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <!-- MAINTENANCE-HIDDEN <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script> MAINTENANCE-HIDDEN -->
 
   <script>
     tailwind.config = {
@@ -106,36 +106,47 @@
 
 <body
   class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark transition-colors duration-300">
-  <div class="relative overflow-x-hidden" id="page-container">
+  <!-- MAINTENANCE-HIDDEN
+<div class="relative overflow-x-hidden" id="page-container">
+MAINTENANCE-HIDDEN -->
     <!-- SHARED HEADER -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+    <!-- MAINTENANCE-HIDDEN
+<header class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
       <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
         <a class="flex items-center" href="index.html">
           <img id="logo-img" src="src/assets/quantico-slogan-orange.png" alt="Quantico Logo" class="h-32 w-auto" />
           <span class="sr-only">Quantico</span>
         </a>
         <div class="flex items-center space-x-4">
+MAINTENANCE-HIDDEN -->
           <!-- CONTACT US (secondary) — desktop only -->
-          <a href="index.html#contact"
+          <!-- MAINTENANCE-HIDDEN
+<a href="index.html#contact"
             class="hidden lg:inline-flex bg-primary/10 dark:bg-primary/20 text-primary font-semibold py-2.5 px-5 rounded-full hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors text-sm whitespace-nowrap"
             data-i18n="header.contactUs">
             Contact us
           </a>
+MAINTENANCE-HIDDEN -->
           <!-- BOOK A CALL CTA — desktop only -->
-          <a href="scheduling.html"
+          <!-- MAINTENANCE-HIDDEN
+<a href="scheduling.html"
             class="hidden lg:inline-flex bg-primary text-white font-semibold py-2.5 px-5 rounded-full shadow hover:opacity-90 transition-opacity text-sm whitespace-nowrap"
             data-i18n="header.bookCall">
             Book a call
           </a>
+MAINTENANCE-HIDDEN -->
           <!-- THEME TOGGLE — desktop only -->
-          <button
+          <!-- MAINTENANCE-HIDDEN
+<button
             class="hidden lg:block p-2 rounded-full text-text-light dark:text-text-dark hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
             id="theme-toggle">
             <img src="src/assets/icon_light_mode-light.svg" alt="Light mode" class="h-6 w-6 block dark:hidden" />
             <img src="src/assets/icon_dark_mode.svg" alt="Dark mode" class="h-6 w-6 hidden dark:block" />
           </button>
+MAINTENANCE-HIDDEN -->
           <!-- LANGUAGE DROPDOWN — desktop only -->
-          <div class="hidden lg:block relative">
+          <!-- MAINTENANCE-HIDDEN
+<div class="hidden lg:block relative">
             <button
               class="flex items-center space-x-1 p-2 rounded-full text-text-light dark:text-text-dark hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
               id="lang-toggle">
@@ -153,21 +164,27 @@
                 href="#">Español</a>
             </div>
           </div>
+MAINTENANCE-HIDDEN -->
           <!-- HAMBURGER — mobile/tablet only -->
-          <button id="hamburger" aria-label="Open menu" aria-expanded="false"
+          <!-- MAINTENANCE-HIDDEN
+<button id="hamburger" aria-label="Open menu" aria-expanded="false"
             class="lg:hidden p-2 rounded-full text-text-light dark:text-text-dark hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
             <span class="material-icons">menu</span>
           </button>
         </div>
       </div>
     </header>
+MAINTENANCE-HIDDEN -->
 
     <!-- DRAWER OVERLAY -->
-    <div id="drawer-overlay"
+    <!-- MAINTENANCE-HIDDEN
+<div id="drawer-overlay"
       class="fixed inset-0 z-40 bg-black/50 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300"></div>
+MAINTENANCE-HIDDEN -->
 
     <!-- SIDE DRAWER -->
-    <aside id="drawer"
+    <!-- MAINTENANCE-HIDDEN
+<aside id="drawer"
       class="fixed top-0 right-0 bottom-0 z-50 w-72 bg-background-light dark:bg-background-dark shadow-2xl translate-x-full transition-transform duration-300 ease-out flex flex-col">
       <div class="flex items-center justify-between px-5 py-4 border-b border-helper/20 dark:border-helper/10">
         <img id="drawer-logo" src="src/assets/quantico-slogan-orange.png" alt="Quantico" class="h-20 w-auto" />
@@ -257,10 +274,14 @@
             A glimpse into the innovative solutions we've delivered.
           </p>
         </div>
+MAINTENANCE-HIDDEN -->
         <!-- Infinite scroller kept full-width / immune to padding -->
-        <div class="mt-12 scroller" data-animated="true">
+        <!-- MAINTENANCE-HIDDEN
+<div class="mt-12 scroller" data-animated="true">
+MAINTENANCE-HIDDEN -->
           <!-- Dynamic projects will be injected here -->
-          <div class="scroller__inner" id="projects-container"></div>
+          <!-- MAINTENANCE-HIDDEN
+<div class="scroller__inner" id="projects-container"></div>
         </div>
       </section>
 
@@ -340,9 +361,11 @@
           </div>
         </div>
       </section>
+MAINTENANCE-HIDDEN -->
 
       <!-- WHY QUANTICO -->
-      <section class="py-20 md:py-32" id="why-quantico">
+      <!-- MAINTENANCE-HIDDEN
+<section class="py-20 md:py-32" id="why-quantico">
         <div class="max-w-5xl mx-auto px-6">
           <div class="max-w-3xl">
             <h2 class="text-4xl md:text-5xl font-bold text-text-light dark:text-text-dark leading-tight"
@@ -387,9 +410,11 @@
           </div>
         </div>
       </section>
+MAINTENANCE-HIDDEN -->
 
       <!-- ABOUT US -->
-      <section class="py-24 md:py-40 bg-background-light dark:bg-background-dark overflow-hidden" id="about">
+      <!-- MAINTENANCE-HIDDEN
+<section class="py-24 md:py-40 bg-background-light dark:bg-background-dark overflow-hidden" id="about">
         <div class="max-w-5xl mx-auto px-6">
           <div class="max-w-4xl mx-auto text-center mb-20">
             <h2 class="text-4xl md:text-5xl font-bold text-text-light dark:text-text-dark mb-6" data-i18n="about.title">
@@ -401,8 +426,10 @@
           </div>
 
           <div class="space-y-24 md:space-y-32">
+MAINTENANCE-HIDDEN -->
             <!-- Pablo Altalef -->
-            <div class="flex flex-col md:flex-row items-center gap-12 md:gap-20">
+            <!-- MAINTENANCE-HIDDEN
+<div class="flex flex-col md:flex-row items-center gap-12 md:gap-20">
               <div class="w-full md:w-1/2 relative">
                 <div class="absolute -inset-4 bg-primary/10 dark:bg-primary/20 rounded-3xl -rotate-2"></div>
                 <div class="relative aspect-[4/5] bg-helper/20 rounded-3xl overflow-hidden shadow-2xl">
@@ -426,9 +453,11 @@
                 </div>
               </div>
             </div>
+MAINTENANCE-HIDDEN -->
 
             <!-- Rodrigo Meoño -->
-            <div class="flex flex-col md:flex-row-reverse items-center gap-12 md:gap-20">
+            <!-- MAINTENANCE-HIDDEN
+<div class="flex flex-col md:flex-row-reverse items-center gap-12 md:gap-20">
               <div class="w-full md:w-1/2 relative">
                 <div class="absolute -inset-4 bg-secondary/10 dark:bg-secondary/20 rounded-3xl rotate-2"></div>
                 <div class="relative aspect-[4/5] bg-helper/20 rounded-3xl overflow-hidden shadow-2xl">
@@ -595,13 +624,17 @@
       </div>
     </footer>
   </div>
+MAINTENANCE-HIDDEN -->
   <!-- Projects data -->
-  <script src="projects.js"></script>
+  <!-- MAINTENANCE-HIDDEN
+<script src="projects.js"></script>
+MAINTENANCE-HIDDEN -->
   <!-- Translations + language handling -->
   <script src="translations.js"></script>
   <script src="maintenance.js"></script>
 
-  <script>
+  <!-- MAINTENANCE-HIDDEN
+<script>
     const THEME_KEY = "quantico-theme";
 
     function getPreferredTheme() {
@@ -854,6 +887,7 @@
       });
     }
   </script>
+MAINTENANCE-HIDDEN -->
 </body>
 
 </html>

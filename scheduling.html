@@ -32,7 +32,7 @@
   <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <!-- MAINTENANCE-HIDDEN <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script> MAINTENANCE-HIDDEN -->
 
   <script>
     tailwind.config = {
@@ -121,37 +121,48 @@
 </head>
 
 <body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark transition-colors duration-300">
-  <div class="relative overflow-x-hidden" id="page-container">
+  <!-- MAINTENANCE-HIDDEN
+<div class="relative overflow-x-hidden" id="page-container">
+MAINTENANCE-HIDDEN -->
 
     <!-- HEADER (matches index.html exactly) -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+    <!-- MAINTENANCE-HIDDEN
+<header class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
       <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
         <a class="flex items-center" href="index.html">
           <img id="logo-img" src="src/assets/quantico-slogan-orange.png" alt="Quantico Logo" class="h-32 w-auto" />
           <span class="sr-only">Quantico</span>
         </a>
         <div class="flex items-center space-x-4">
+MAINTENANCE-HIDDEN -->
           <!-- CONTACT US (secondary) — desktop only -->
-          <a href="index.html#contact"
+          <!-- MAINTENANCE-HIDDEN
+<a href="index.html#contact"
             class="hidden lg:inline-flex bg-primary/10 dark:bg-primary/20 text-primary font-semibold py-2.5 px-5 rounded-full hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors text-sm whitespace-nowrap"
             data-i18n="header.contactUs">
             Contact us
           </a>
+MAINTENANCE-HIDDEN -->
           <!-- BOOK A CALL CTA — desktop only -->
-          <a href="scheduling.html"
+          <!-- MAINTENANCE-HIDDEN
+<a href="scheduling.html"
             class="hidden lg:inline-flex bg-primary text-white font-semibold py-2.5 px-5 rounded-full shadow hover:opacity-90 transition-opacity text-sm whitespace-nowrap"
             data-i18n="header.bookCall">
             Book a call
           </a>
+MAINTENANCE-HIDDEN -->
           <!-- THEME TOGGLE — desktop only -->
-          <button
+          <!-- MAINTENANCE-HIDDEN
+<button
             class="hidden lg:block p-2 rounded-full text-text-light dark:text-text-dark hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
             id="theme-toggle">
             <img src="src/assets/icon_light_mode-light.svg" alt="Light mode" class="h-6 w-6 block dark:hidden" />
             <img src="src/assets/icon_dark_mode.svg" alt="Dark mode" class="h-6 w-6 hidden dark:block" />
           </button>
+MAINTENANCE-HIDDEN -->
           <!-- LANGUAGE DROPDOWN — desktop only -->
-          <div class="hidden lg:block relative">
+          <!-- MAINTENANCE-HIDDEN
+<div class="hidden lg:block relative">
             <button
               class="flex items-center space-x-1 p-2 rounded-full text-text-light dark:text-text-dark hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
               id="lang-toggle">
@@ -164,20 +175,26 @@
               <a data-lang="es" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-black/5 dark:hover:bg-white/10" href="#">Español</a>
             </div>
           </div>
+MAINTENANCE-HIDDEN -->
           <!-- HAMBURGER — mobile/tablet only -->
-          <button id="hamburger" aria-label="Open menu" aria-expanded="false"
+          <!-- MAINTENANCE-HIDDEN
+<button id="hamburger" aria-label="Open menu" aria-expanded="false"
             class="lg:hidden p-2 rounded-full text-text-light dark:text-text-dark hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
             <span class="material-icons">menu</span>
           </button>
         </div>
       </div>
     </header>
+MAINTENANCE-HIDDEN -->
 
     <!-- DRAWER OVERLAY -->
-    <div id="drawer-overlay" class="fixed inset-0 z-40 bg-black/50 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300"></div>
+    <!-- MAINTENANCE-HIDDEN
+<div id="drawer-overlay" class="fixed inset-0 z-40 bg-black/50 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300"></div>
+MAINTENANCE-HIDDEN -->
 
     <!-- SIDE DRAWER -->
-    <aside id="drawer" class="fixed top-0 right-0 bottom-0 z-50 w-72 bg-background-light dark:bg-background-dark shadow-2xl translate-x-full transition-transform duration-300 ease-out flex flex-col">
+    <!-- MAINTENANCE-HIDDEN
+<aside id="drawer" class="fixed top-0 right-0 bottom-0 z-50 w-72 bg-background-light dark:bg-background-dark shadow-2xl translate-x-full transition-transform duration-300 ease-out flex flex-col">
       <div class="flex items-center justify-between px-5 py-4 border-b border-helper/20 dark:border-helper/10">
         <img id="drawer-logo" src="src/assets/quantico-slogan-orange.png" alt="Quantico" class="h-20 w-auto" />
         <button id="drawer-close" aria-label="Close menu"
@@ -218,9 +235,11 @@
 
     <main class="pt-48 pb-24">
       <div class="max-w-5xl mx-auto px-6">
+MAINTENANCE-HIDDEN -->
 
         <!-- HERO -->
-        <div class="mb-14">
+        <!-- MAINTENANCE-HIDDEN
+<div class="mb-14">
           <span class="pill" data-i18n="scheduling.label">
             <span class="pill-dot"></span>
             Schedule a call
@@ -232,15 +251,21 @@
             Pick a time that works for you and we'll take it from there. No commitments — just a conversation.
           </p>
         </div>
+MAINTENANCE-HIDDEN -->
 
         <!-- MAIN GRID: booking calendar left, info right -->
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
+        <!-- MAINTENANCE-HIDDEN
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
+MAINTENANCE-HIDDEN -->
 
           <!-- CUSTOM BOOKING CALENDAR -->
-          <div class="lg:col-span-2">
+          <!-- MAINTENANCE-HIDDEN
+<div class="lg:col-span-2">
             <div class="grid sm:grid-cols-2 gap-6">
+MAINTENANCE-HIDDEN -->
               <!-- Calendar -->
-              <div class="booking-card bg-card-light dark:bg-card-dark p-6">
+              <!-- MAINTENANCE-HIDDEN
+<div class="booking-card bg-card-light dark:bg-card-dark p-6">
                 <div class="flex justify-between items-center mb-6">
                   <h3 class="font-bold text-text-light dark:text-text-dark" id="cal-month-label">&nbsp;</h3>
                   <div class="flex gap-1">
@@ -257,9 +282,11 @@
                 <div class="grid grid-cols-7 gap-1 mb-2" id="cal-weekdays"></div>
                 <div class="grid grid-cols-7 gap-1" id="cal-days"></div>
               </div>
+MAINTENANCE-HIDDEN -->
 
               <!-- Time slots -->
-              <div class="booking-card bg-card-light dark:bg-card-dark p-6 flex flex-col">
+              <!-- MAINTENANCE-HIDDEN
+<div class="booking-card bg-card-light dark:bg-card-dark p-6 flex flex-col">
                 <div class="flex items-center justify-between gap-3 mb-4">
                   <h3 class="font-bold text-text-light dark:text-text-dark" data-i18n="scheduling.slots.title">
                     Available times
@@ -278,9 +305,11 @@
                 </div>
               </div>
             </div>
+MAINTENANCE-HIDDEN -->
 
             <!-- Booking form -->
-            <div id="booking-form-wrap" class="hidden booking-card bg-card-light dark:bg-card-dark p-6 mt-6">
+            <!-- MAINTENANCE-HIDDEN
+<div id="booking-form-wrap" class="hidden booking-card bg-card-light dark:bg-card-dark p-6 mt-6">
               <h3 class="font-bold text-text-light dark:text-text-dark mb-1" data-i18n="scheduling.form.title">
                 Confirm your details
               </h3>
@@ -323,9 +352,11 @@
                 </button>
               </form>
             </div>
+MAINTENANCE-HIDDEN -->
 
             <!-- Success state -->
-            <div id="booking-success" class="hidden booking-card bg-card-light dark:bg-card-dark p-8 mt-6 text-center">
+            <!-- MAINTENANCE-HIDDEN
+<div id="booking-success" class="hidden booking-card bg-card-light dark:bg-card-dark p-8 mt-6 text-center">
               <span class="material-icons text-primary text-5xl mb-3">event_available</span>
               <h3 class="text-xl font-bold text-text-light dark:text-text-dark mb-2" data-i18n="scheduling.success.title">
                 You're booked!
@@ -341,9 +372,11 @@
               </a>
             </div>
           </div>
+MAINTENANCE-HIDDEN -->
 
           <!-- SIDEBAR: What to expect -->
-          <div class="lg:col-span-1 space-y-8">
+          <!-- MAINTENANCE-HIDDEN
+<div class="lg:col-span-1 space-y-8">
 
             <div>
               <h2 class="text-xl font-bold text-text-light dark:text-text-dark mb-6" data-i18n="scheduling.what.title">
@@ -382,12 +415,16 @@
                 </div>
               </div>
             </div>
+MAINTENANCE-HIDDEN -->
 
             <!-- Divider -->
-            <div class="border-t border-helper/20 dark:border-helper/10"></div>
+            <!-- MAINTENANCE-HIDDEN
+<div class="border-t border-helper/20 dark:border-helper/10"></div>
+MAINTENANCE-HIDDEN -->
 
             <!-- Email alternative -->
-            <div>
+            <!-- MAINTENANCE-HIDDEN
+<div>
               <p class="text-sm text-text-light/70 dark:text-text-dark/70" data-i18n="scheduling.contact">Prefer email?</p>
               <a href="mailto:admin@quantico.gt"
                 class="mt-1 inline-flex items-center gap-1 text-sm font-medium text-primary hover:opacity-75 transition-opacity"
@@ -405,9 +442,11 @@
                 Go to contact form
               </a>
             </div>
+MAINTENANCE-HIDDEN -->
 
             <!-- Back link -->
-            <div>
+            <!-- MAINTENANCE-HIDDEN
+<div>
               <a href="index.html"
                 class="inline-flex items-center gap-1 text-sm text-text-light/60 dark:text-text-dark/60 hover:text-primary dark:hover:text-primary transition-colors">
                 <span class="material-icons text-base">arrow_back</span>
@@ -418,9 +457,11 @@
         </div>
       </div>
     </main>
+MAINTENANCE-HIDDEN -->
 
     <!-- PORTFOLIO SLIDER -->
-    <section class="py-20 md:py-32">
+    <!-- MAINTENANCE-HIDDEN
+<section class="py-20 md:py-32">
       <div class="max-w-5xl mx-auto px-6 text-center">
         <h2 class="text-3xl md:text-4xl font-bold text-text-light dark:text-text-dark" data-i18n="portfolio.title">
           Our Portfolio
@@ -433,9 +474,11 @@
         <div class="scroller__inner" id="projects-container"></div>
       </div>
     </section>
+MAINTENANCE-HIDDEN -->
 
     <!-- FOOTER (matches index.html) -->
-    <footer class="bg-card-light dark:bg-card-dark border-t border-helper/20 dark:border-helper/10">
+    <!-- MAINTENANCE-HIDDEN
+<footer class="bg-card-light dark:bg-card-dark border-t border-helper/20 dark:border-helper/10">
       <div class="max-w-5xl mx-auto px-6 py-16">
         <div class="grid grid-cols-1 gap-12 md:grid-cols-5 md:gap-8 text-center md:text-left">
           <div class="flex justify-center md:justify-start items-start">
@@ -502,14 +545,18 @@
     </footer>
 
   </div>
+MAINTENANCE-HIDDEN -->
 
   <!-- Projects data (powers the portfolio scroller) -->
-  <script src="projects.js"></script>
+  <!-- MAINTENANCE-HIDDEN
+<script src="projects.js"></script>
+MAINTENANCE-HIDDEN -->
   <!-- Translations + language handling -->
   <script src="translations.js"></script>
   <script src="maintenance.js"></script>
 
-  <script>
+  <!-- MAINTENANCE-HIDDEN
+<script>
     const THEME_KEY = "quantico-theme";
 
     function getPreferredTheme() {
@@ -964,5 +1011,6 @@
       renderCalendarGrid();
     }
   </script>
+MAINTENANCE-HIDDEN -->
 </body>
 </html>
